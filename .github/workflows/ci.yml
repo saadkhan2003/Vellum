@@ -97,7 +97,7 @@ jobs:
           cache-on-failure: true
       - name: Cache LunarG Vulkan SDK 1.4.304.1
         id: vulkan-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: C:\VulkanSDK\1.4.304.1
           key: windows-vulkan-sdk-1.4.304.1
